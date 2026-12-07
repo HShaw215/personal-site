@@ -17,25 +17,26 @@ const Main = () => {
                 {/* <img src={hunter} class="pic" alt="Hunter Shaw"></img> */}
                 <body class="bio">
                     <p>
-                        Hello, I'm Hunter. I am a software engineer living in New York. Currently I work at 
+                        Hello, I'm Hunter, a senior software engineer currently working at 
+                        <a class='project' href='https://www.flocksafety.com/'> Flock Safety</a>
+                        , a public safety company working to prevent crime. My role involves building out
+                        user authentication and permission provisioning.
+                    </p>
+                    <p>
+                        Before Flock, I worked at
                         <a class='project' href='https://rekuberate.org'> ReKuberate</a>
                         , a Kubernetes cluster monitoring tool with visualization capabilities.
                     </p>
                     <p>
-                        Before ReKuberate, I worked as a software engineer at  
+                        Way before that, I worked as a software engineer at  
                         <a class='project' href='https://www.brooklyngrid.com/'> Brooklyn Grid </a>
                          designing and building various fullstack applications to track rentals and
-                         violations.
-                    </p>
-                    <p>
-                        Projects that I have recently worked on include 
-                        <a class='project' href='https://conquest-7ffadf4c2da1.herokuapp.com/'> Conquest</a>
-                        , a test tracking tool, and a website for the rental company 
+                         building violations. I also created the website for the rental company
                         <a class='project' href='https://bestopllc.com/'> Bestop</a>.
                     </p>
                     <p>
-                        Outside of coding I am passionate about hockey, reading, skiing, and DJing. If you want to talk more about
-                        coding or any of my hobbies, feel free to reach out to me via email or on LinkedIn.
+                        Outside of coding I am passionate about doing standup comedy, writing sci-fi, hockey, 
+                        reading, skiing, and DJing.
                     </p>
                 </body>
             </section>
