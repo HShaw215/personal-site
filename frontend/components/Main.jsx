@@ -18,9 +18,8 @@ const Main = () => {
                 <body class="bio">
                     <p>
                         Hello, I'm Hunter, a senior software engineer currently working at 
-                        <a class='project' href='https://www.flocksafety.com/'> Flock Safety</a>
-                        , a public safety company working to prevent crime. My role involves building out
-                        user authentication and permission provisioning.
+                        <a class='project' href='https://www.flocksafety.com/'> Flock Safety</a>. 
+                        My role involves building out user authentication and permission provisioning.
                     </p>
                     <p>
                         Before Flock, I worked at
